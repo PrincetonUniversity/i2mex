@@ -279,7 +279,8 @@ L_I2MEX_EXTERNAL_DEP := \
 	$(L_NETCDF) \
 	$(L_LAPACK) \
 	$(L_BLAS) \
-	$(L_FLIBS)
+	$(L_FLIBS) \
+	$(L_EDIT)
 
 
 L_I2MEX_DEP := \
